@@ -1,8 +1,8 @@
 # Homebrew cask template; scripts/release.sh fills in the version and checksum and writes
 # it to the tap (niklascarlsen/homebrew-tap).
 cask "leap" do
-  version "0.2.0"
-  sha256 "451b751112bb3bf7a237b7388f11e0965af55727db5c3dcaed8821867e1ab536"
+  version "0.2.1"
+  sha256 "e55ec3016ad94026eb65146106cb891ecc1c6c0e81266b18746a359e77334bbf"
 
   url "https://github.com/niklascarlsen/leap/releases/download/v#{version}/Leap-#{version}.zip"
   name "Leap"
